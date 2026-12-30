@@ -1,6 +1,6 @@
 Designator,Part_Number_or_Name,Description,Footprint_Package,Qty_Ordered,Store,Net_PLN,Brutto_PLN,Link,Notes
 MECH_HS,SK68-75SA,"Shared heatsink 75x46x33mm (for Q1-Q4)",External,1,TME,28.09,34.55,https://www.tme.eu/pl/details/sk68-75sa/radiatory/fischer-elektronik/,"Use with 4x TO-220 insulating pads + bushings"
-POT_FREQ1 POT_DUTY1 RVPOT_BPS1,RK09D1130C2P,"Potentiometer 10k linear vertical (6mm shaft)",Vertical THT,3,TME,16.35,20.11,https://www.tme.eu/pl/details/rk09d1130c2p/potencjometry-jednoobrotowe-weglowe/alps/,"FREQ / DUTY / BPS controls"
+POT_FREQ1 POT_DUTY1 POT_BPS1,RK09D1130C2P,"Potentiometer 10k linear vertical (6mm shaft)",Vertical THT,3,TME,16.35,20.11,https://www.tme.eu/pl/details/rk09d1130c2p/potencjometry-jednoobrotowe-weglowe/alps/,"FREQ / DUTY / BPS controls"
 J1 J5,MKDS1.5/2-5.08,"Screw terminal 2-pin 5.08mm pitch",THT 5.08mm,2,TME,7.58,9.32,https://www.tme.eu/pl/details/mkds1.5_2-5.08/listwy-zaciskowe-do-druku/phoenix-contact/1715721/,"Power IN and primary coil OUT"
 R9,MOF1WS-4K7,"Resistor 4.7k Ohm 1W (pack/MOQ 20)",DIN0411,20,TME,4.15,5.10,https://www.tme.eu/pl/details/mof1ws-4k7/rezystory-tht/sr-passives/,"1 used (C2 bleeder)"
 R_G1-R_G4,RCA120610R0FKEA,"Resistor 10 Ohm 1206 (pack/MOQ 10)",1206,10,TME,2.66,3.27,https://www.tme.eu/pl/details/rca120610r0fkea/rezystory-smd/vishay/,"4 used (gate turn-on)"
