@@ -5303,6 +5303,12 @@
 		(uuid "10880c9f-aff9-46f7-acbb-6cee244e0bbf")
 	)
 	(junction
+		(at 74.93 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "11b98b0c-c32d-41c0-b655-9c78d63cab3b")
+	)
+	(junction
 		(at 193.04 135.89)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5337,6 +5343,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "39729545-36cb-4ff7-a563-80acd8970ed9")
+	)
+	(junction
+		(at 69.85 106.68)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "4102d99d-df54-462d-92ea-9f0ca1949749")
 	)
 	(junction
 		(at 59.69 39.37)
@@ -5441,12 +5453,6 @@
 		(uuid "759060bd-7880-441e-a2d4-e965d17230bb")
 	)
 	(junction
-		(at 59.69 106.68)
-		(diameter 0)
-		(color 0 0 0 0)
-		(uuid "760409f3-1713-429f-89ac-ddd02a65bbc1")
-	)
-	(junction
 		(at 191.77 64.77)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5519,6 +5525,12 @@
 		(uuid "a73c05b7-7b6a-4eac-aa17-99ec9dcf59b2")
 	)
 	(junction
+		(at 80.01 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ab1d0c77-cd28-41e8-be36-c185344eaf6c")
+	)
+	(junction
 		(at 69.85 63.5)
 		(diameter 0)
 		(color 0 0 0 0)
@@ -5559,6 +5571,12 @@
 		(diameter 0)
 		(color 0 0 0 0)
 		(uuid "bee67cfb-c78b-433f-8420-b57761f5434b")
+	)
+	(junction
+		(at 74.93 99.06)
+		(diameter 0)
+		(color 0 0 0 0)
+		(uuid "ca7b7128-2a5e-4c0f-b2bc-66fc96ec9929")
 	)
 	(junction
 		(at 213.36 143.51)
@@ -6026,6 +6044,16 @@
 	)
 	(wire
 		(pts
+			(xy 69.85 99.06) (xy 80.01 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "42559f15-c1b7-4e94-a2f2-aa8d57340765")
+	)
+	(wire
+		(pts
 			(xy 180.34 124.46) (xy 180.34 133.35)
 		)
 		(stroke
@@ -6103,6 +6131,16 @@
 			(type default)
 		)
 		(uuid "489db6f3-1279-4251-8ee5-aec6fe3e0a7f")
+	)
+	(wire
+		(pts
+			(xy 80.01 99.06) (xy 85.09 99.06)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "48ec1cce-18b2-4eb3-b8fa-ed0b7665ac5a")
 	)
 	(wire
 		(pts
@@ -6336,16 +6374,6 @@
 	)
 	(wire
 		(pts
-			(xy 82.55 106.68) (xy 87.63 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "8056fcc9-75c4-4ee0-bbe3-d6f8a7c4e9e5")
-	)
-	(wire
-		(pts
 			(xy 153.67 58.42) (xy 167.64 58.42)
 		)
 		(stroke
@@ -6453,6 +6481,16 @@
 			(type default)
 		)
 		(uuid "8d3155f9-6293-4c9e-b8a6-f1c87995c796")
+	)
+	(wire
+		(pts
+			(xy 69.85 106.68) (xy 74.93 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "8d3675e1-a1ba-43bd-998d-5c1c1a7421f7")
 	)
 	(wire
 		(pts
@@ -6733,16 +6771,6 @@
 			(type default)
 		)
 		(uuid "bc93a539-e764-44fd-bc01-da004d5606ca")
-	)
-	(wire
-		(pts
-			(xy 54.61 106.68) (xy 59.69 106.68)
-		)
-		(stroke
-			(width 0)
-			(type default)
-		)
-		(uuid "bd18471b-e37c-4d17-b2ef-bd1e59df60e5")
 	)
 	(wire
 		(pts
@@ -7046,6 +7074,16 @@
 	)
 	(wire
 		(pts
+			(xy 59.69 106.68) (xy 69.85 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "f1013817-5bd0-49fb-aec7-811dc4ff622f")
+	)
+	(wire
+		(pts
 			(xy 157.48 143.51) (xy 167.64 143.51)
 		)
 		(stroke
@@ -7113,6 +7151,16 @@
 			(type default)
 		)
 		(uuid "fd3299e8-4d8b-4a81-abc2-a4c0540d65cc")
+	)
+	(wire
+		(pts
+			(xy 74.93 106.68) (xy 80.01 106.68)
+		)
+		(stroke
+			(width 0)
+			(type default)
+		)
+		(uuid "fd7cd008-d0a4-4536-9d97-bdcd7e000302")
 	)
 	(label "LO_B"
 		(at 220.98 147.32 0)
@@ -7255,12 +7303,12 @@
 		(uuid "c730b982-af20-49f1-9225-c07db313e8cd")
 	)
 	(label "SW_A"
-		(at 87.63 106.68 0)
+		(at 85.09 99.06 180)
 		(effects
 			(font
 				(size 1.27 1.27)
 			)
-			(justify left bottom)
+			(justify right bottom)
 		)
 		(uuid "ca2154f3-9645-4539-b1f1-36447be653a9")
 	)
@@ -9697,7 +9745,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 63.5 106.68 270)
+		(at 69.85 102.87 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9707,7 +9755,7 @@
 		(dnp no)
 		(uuid "453381d3-2548-489a-b2b4-bbc88f329e2a")
 		(property "Reference" "C_P1"
-			(at 60.96 109.982 90)
+			(at 70.612 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9718,7 +9766,7 @@
 			)
 		)
 		(property "Value" "1uF/400V MKP"
-			(at 56.642 112.014 90)
+			(at 72.898 110.744 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9729,7 +9777,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
-			(at 59.69 107.6452 0)
+			(at 68.8848 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9740,7 +9788,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 63.5 106.68 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9751,7 +9799,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 63.5 106.68 0)
+			(at 69.85 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9778,7 +9826,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 78.74 106.68 270)
+		(at 80.01 102.87 180)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -9788,7 +9836,7 @@
 		(dnp no)
 		(uuid "4826dd20-3c62-4ff2-9716-d5d769b5ad34")
 		(property "Reference" "C_P3"
-			(at 77.216 110.236 90)
+			(at 82.55 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9799,7 +9847,7 @@
 			)
 		)
 		(property "Value" "1uF/400V MKP"
-			(at 73.914 112.014 90)
+			(at 98.806 104.14 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9810,7 +9858,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
-			(at 74.93 107.6452 0)
+			(at 79.0448 99.06 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9821,7 +9869,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 78.74 106.68 0)
+			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -9832,7 +9880,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 78.74 106.68 0)
+			(at 80.01 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10097,7 +10145,7 @@
 	)
 	(symbol
 		(lib_id "Device:C")
-		(at 71.12 106.68 90)
+		(at 74.93 102.87 0)
 		(unit 1)
 		(body_style 1)
 		(exclude_from_sim no)
@@ -10107,7 +10155,7 @@
 		(dnp no)
 		(uuid "55b0fdab-de5e-4f6e-b354-b83d2f31a824")
 		(property "Reference" "C_P2"
-			(at 73.914 103.378 90)
+			(at 72.39 108.204 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10118,7 +10166,7 @@
 			)
 		)
 		(property "Value" "1uF/400V MKP"
-			(at 80.01 101.6 90)
+			(at 76.708 110.49 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -10129,7 +10177,7 @@
 			)
 		)
 		(property "Footprint" "Capacitor_THT:C_Rect_L18.0mm_W8.0mm_P15.00mm_FKS3_FKP3"
-			(at 74.93 105.7148 0)
+			(at 75.8952 106.68 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10140,7 +10188,7 @@
 			)
 		)
 		(property "Datasheet" ""
-			(at 71.12 106.68 0)
+			(at 74.93 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
@@ -10151,7 +10199,7 @@
 			)
 		)
 		(property "Description" "Unpolarized capacitor"
-			(at 71.12 106.68 0)
+			(at 74.93 102.87 0)
 			(hide yes)
 			(show_name no)
 			(do_not_autoplace no)
