@@ -41,4 +41,4 @@ SHIP_EXT,Allegro / Kamami shipping,"Combined external shipping",Shipping,1,Alleg
 C_P3,MKP film cap (future DRSSTC),"Reserved parallel primary cap footprint",P15.0mm,0,N/A,0.00,0.00,N/A,"DNP - reserved for mini-DRSSTC"
 C13-C16,470pF 250V C0G disc,"Optional RC snubber caps",P5.0mm,0,N/A,0.00,0.00,N/A,"DNP - populate only if scope shows ringing"
 R1-R4,10-22 Ohm 2W resistor,"Optional RC snubber resistors",DIN0411,0,N/A,0.00,0.00,N/A,"DNP - populate only if scope shows ringing"
-OWNED,Secondary wire 0.22mm + 50mm PVC pipe + PLA filament + DSO3D12 + 24-36V PSU,"Already owned materials and test gear",Misc,1,Owned,0.00,0.00,N/A,"Already owned"
+
