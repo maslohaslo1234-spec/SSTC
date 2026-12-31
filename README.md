@@ -21,7 +21,8 @@ My first tesla coil designed from scratch. It's a solid state tesla coli, runnin
 - C_P3, C13–C16, R1–R4 for now do not place components they will be used for otional snubbers and they also make future upadate to DRSSTC posiible on the same PCB.
 - The borad is 100mmx100mm and was routed by hand
 
-OnShape link :https://cad.onshape.com/documents/3bd4a68f9c01cefcf3bf6e76/w/c9c36473a01a78889dd8403e/e/2bfe88f258e5b12638b85558
+OnShape link: 
+https://cad.onshape.com/documents/3bd4a68f9c01cefcf3bf6e76/w/c9c36473a01a78889dd8403e/e/2bfe88f258e5b12638b85558
 
 ## Repository structure
 - `/bom.csv` — complete BOM with links and shipping information
