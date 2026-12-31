@@ -8751,8 +8751,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IR2181"
-			(at 183.896 43.942 0)
+		(property "Value" "IRS2186STRPBF"
+			(at 177.8 28.956 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -8762,7 +8762,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 184.15 43.18 0)
 			(hide yes)
 			(show_name no)
@@ -9247,8 +9247,8 @@
 				(justify left)
 			)
 		)
-		(property "Value" "IR2181"
-			(at 183.642 72.136 0)
+		(property "Value" "IRS2186STRPBF"
+			(at 178.054 58.928 0)
 			(show_name no)
 			(do_not_autoplace no)
 			(effects
@@ -9258,7 +9258,7 @@
 				(justify left)
 			)
 		)
-		(property "Footprint" "Package_DIP:DIP-8_W7.62mm_Socket"
+		(property "Footprint" "Package_SO:SOIC-8_3.9x4.9mm_P1.27mm"
 			(at 184.15 72.39 0)
 			(hide yes)
 			(show_name no)
